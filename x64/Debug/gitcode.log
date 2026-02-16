@@ -1,0 +1,3 @@
+﻿  gitcode.cpp
+C:\Users\N.Vishnitskiy\source\repos\gitcode\gitcode\gitcode.cpp(1,10): warning C4067: непредвиденные лексемы за директивой препроцессора, требуется newline
+  gitcode.vcxproj -> C:\Users\N.Vishnitskiy\source\repos\gitcode\x64\Debug\gitcode.exe
